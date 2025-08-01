@@ -1,0 +1,6 @@
+{
+  "fullName": "Mahmoud Ahmed",
+  "email": "ma5741@gmail.com",
+  "password": "12345678",
+  "phoneNumber": "01029442023"
+}
